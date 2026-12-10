@@ -1,2 +1,2 @@
-# Project-3
+# Harry Potter 
 This is my third project 
